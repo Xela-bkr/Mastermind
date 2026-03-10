@@ -1,0 +1,12 @@
+Win
+5
+EASY
+Loose
+0
+MIDDLE
+Win
+6
+MIDDLE
+Win
+6
+EASY
